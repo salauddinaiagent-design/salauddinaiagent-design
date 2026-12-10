@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Sala Uddin 👋
 
-<!--
-**salauddinaiagent-design/salauddinaiagent-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation Expert** building smart automation for e-commerce businesses.
 
-Here are some ideas to get you started:
+I help online sellers automate the repetitive work that eats their day:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 **Customer replies** — AI chatbots that answer price, size, stock and delivery questions instantly, 24/7
+- 📦 **Order workflows** — automatic order confirmation and organized order tracking
+- 🔁 **Follow-ups** — delivery updates and re-engagement messages, sent on time
+- 📊 **Daily reports** — orders, sales and best sellers in one clear summary
+
+## What I work with
+
+`AI Chatbots` · `Workflow Automation` · `Process Automation` · `E-commerce` · `Customer Service Automation`
+
+## Find me
+
+- Facebook: https://www.facebook.com/SalaUddinAIAutomation
+- Instagram: @salauddin.aiagent
+- LinkedIn: https://www.linkedin.com/in/sala-uddin-069b6a454/
+- YouTube: https://www.youtube.com/@SalaUddinAIAutomation
+
+> Automate replies. Orders. Follow-ups.
